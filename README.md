@@ -5,6 +5,10 @@
 
 ### Project Overview
 
+## Performance Appraisal Visualisation
+
+![Aitana Bonmatí Performance Appraisal](Dalia%20Robin%20Dias%20-%20Sports%20and%20Performance%20Analytics-%20Performance%20Appraisal%20Individual%20Assignment%20%282%29.png)
+
 An individual academic project completed as part of the MSc Business Analytics programme at UCD Michael Smurfit Graduate Business School.
 
 This project evaluates Aitana Bonmatí's football performance using real-world sports data, statistical analysis, peer benchmarking and predictive modelling.
